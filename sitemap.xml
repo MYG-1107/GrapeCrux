@@ -5,7 +5,7 @@
   <url><loc>https://grapecrux.com/services/</loc></url>
   <url><loc>https://grapecrux.com/industries/</loc></url>
   <url><loc>https://grapecrux.com/work/</loc></url>
-  <url><loc>https://grapecrux.com/blogs/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://grapecrux.com/blogs/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://grapecrux.com/careers/</loc></url>
   <url><loc>https://grapecrux.com/contact/</loc></url>
   <url><loc>https://grapecrux.com/privacy/</loc></url>
@@ -134,7 +134,7 @@
   <url><loc>https://grapecrux.com/resources/cloud-migration-checklist/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://grapecrux.com/resources/business-automation-opportunity-checklist/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://grapecrux.com/project-assessment/</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://grapecrux.com/blogs/archive/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/archive/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://grapecrux.com/blogs/ai-coding-agents-in-software-delivery-2026/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://grapecrux.com/blogs/model-context-protocol-mcp-security-enterprise-integrations/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://grapecrux.com/blogs/post-quantum-cryptography-migration-for-software-teams/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -195,4 +195,14 @@
 <url><loc>https://grapecrux.com/blogs/ecommerce-automation-orders-inventory-crm-integration/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://grapecrux.com/blogs/mobile-app-vs-pwa-vs-responsive-website/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://grapecrux.com/blogs/website-maintenance-checklist-security-backups-performance/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/context-engineering-llms-context-windows-memory-retrieval/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/llm-prompt-caching-reduce-token-cost-latency/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/promptops-version-test-deploy-production-prompts/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/llm-as-a-judge-ai-evaluation-human-calibration/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/multimodal-prompt-engineering-images-audio-video/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/automatic-prompt-optimization-dspy-evaluation-driven-tuning/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/llm-tool-calling-function-calling-reliable-ai-integrations/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/prompt-chaining-multi-step-llm-workflows-validation/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/how-to-prompt-reasoning-models-clear-goals-constraints/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grapecrux.com/blogs/text-to-sql-llm-prompting-schema-validation-security/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

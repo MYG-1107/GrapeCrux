@@ -26,8 +26,8 @@ assert.ok(archive.includes('id="blog-search"') && archive.includes('id="blog-cat
 assert.ok(archive.includes('id="blog-pagination"') && archive.includes('id="blog-next"'), 'The full archive must expose pagination');
 assert.ok(archive.includes('id="blog-clear-filters"'), 'The archive must expose a clear-filters control');
 assert.ok(!archive.includes('</a></div></article>'), 'Archive cards must not contain extra closing div elements');
-assert.equal((archive.match(/class="article-card blog-archive-item"/g) || []).length, 128, 'The archive must contain all 128 article links in the original HTML');
-assert.ok(archive.includes('"@type":"CollectionPage"') && archive.includes('"numberOfItems":128'), 'The archive structured data must describe the full library');
+assert.equal((archive.match(/class="article-card blog-archive-item"/g) || []).length, 138, 'The archive must contain all 138 article links in the original HTML');
+assert.ok(archive.includes('"@type":"CollectionPage"') && archive.includes('"numberOfItems":138'), 'The archive structured data must describe the full library');
 assert.match(archive, /name="robots" content="index,follow/i);
 assert.match(archive, /<link rel="canonical" href="https:\/\/grapecrux\.com\/blogs\/archive\/">/);
 assert.ok(archiveJs.includes('new URLSearchParams(window.location.search)'), 'Topic links must pre-filter the archive');
@@ -38,7 +38,7 @@ const blogRoot = path.join(root, 'blogs');
 const articleSlugs = fs.readdirSync(blogRoot, {withFileTypes:true})
   .filter(entry => entry.isDirectory() && entry.name !== 'archive' && fs.existsSync(path.join(blogRoot, entry.name, 'index.html')))
   .map(entry => entry.name);
-assert.equal(articleSlugs.length, 128, 'There must be 128 individual indexable article pages');
+assert.equal(articleSlugs.length, 138, 'There must be 138 individual indexable article pages');
 
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 assert.equal(sitemapUrls.length, new Set(sitemapUrls).size, 'The sitemap must not contain duplicate URLs');
@@ -81,4 +81,4 @@ for (const slug of ['llm-inference-optimization-production-latency-cost','opente
   assert.ok(page.includes('Further reading') && page.includes('Start a project'), slug + ' must link sources and related services');
 }
 
-console.log('Blog reading experience checks passed: curated hub, 128-article archive, 128 indexable articles, sitemap, SEO schema, section navigation and responsive styles.');
+console.log('Blog reading experience checks passed: curated hub, 138-article archive, 138 indexable articles, sitemap, SEO schema, section navigation and responsive styles.');
